@@ -8,5 +8,9 @@ Welcome to the initial_test wiki!
 2. customize the shell (i do really miss at least the ll alias)
 - in ~/.bashrc there was already a secction, but there is also already the -f check for .bashrc_aliases which i prefered, so the ~/.bash_aliases file has been created by adding just the line <code>alias ll='ls -l'</code>
 
+3. Finding games for kids
+-  <code>sudo apt-cache search game</code>
+
+
 
 
