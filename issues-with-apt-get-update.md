@@ -15,4 +15,12 @@ pub   rsa2048 2012-06-17 [SC]
 uid           [ unknown] Raspberry Pi Archive Signing Key
 sub   rsa2048 2012-06-17 [E]
 ```
+###delete obsolte or expire key
+<code>sudo apt-key del key_id</code>
+where key_id are the last 8 characters in the second line see example above
+the key_id would be 0011 1A2B
 
+##GPG / NO_PUBKEY error for http://archive.raspberrypi.org/debian
+when executing <code>sudo apt-get update</code> i got this error this could be resolved via
+<code>wget https://archive.raspberrpi.org/debian/raspberrypi.gpg.key -O - | sudo apt-key add -</code>
+this is adding a new key which can be checked with <code>sudp apt-key list</code>
