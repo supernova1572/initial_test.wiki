@@ -18,7 +18,9 @@ sub   rsa2048 2012-06-17 [E]
 ### delete obsolte or expire key
 <code>sudo apt-key del key_id</code>
 where key_id are the last 8 characters in the second line see example above
-the key_id would be 0011 1A2B
+the key_id would be 0011 1A2B so the comad would look like this:
+<code>sudo apt-key del 0011 1A2B</code>
+
 
 ## GPG / NO_PUBKEY error for http://archive.raspberrypi.org/debian
 when executing <code>sudo apt-get update</code> i got this error this could be resolved via
